@@ -1,0 +1,937 @@
+{
+  "factorial_overview": [
+    {
+      "ci_lower_s": 1.9717244285714284,
+      "ci_upper_s": 2.1485258309523805,
+      "contrast": "B_minus_A",
+      "effect_s": 2.0688965388888887,
+      "metric": "mean_time_loss_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 0.09833999047619041,
+      "ci_upper_s": 1.4100792000000002,
+      "contrast": "D_minus_C",
+      "effect_s": 0.7150636817460316,
+      "metric": "mean_time_loss_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 34.6531485484127,
+      "ci_upper_s": 38.06796136984127,
+      "contrast": "C_minus_A",
+      "effect_s": 36.30147526904762,
+      "metric": "mean_time_loss_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 32.90361553253969,
+      "ci_upper_s": 37.09201757857143,
+      "contrast": "D_minus_B",
+      "effect_s": 34.94764241190476,
+      "metric": "mean_time_loss_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": -2.0015172365079366,
+      "ci_upper_s": -0.6410911674603169,
+      "contrast": "interaction",
+      "effect_s": -1.3538328571428568,
+      "metric": "mean_time_loss_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 1.5482045666666662,
+      "ci_upper_s": 1.735790421428571,
+      "contrast": "B_minus_A",
+      "effect_s": 1.6351646039682535,
+      "metric": "mean_time_loss_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 1.0154339468253966,
+      "ci_upper_s": 2.515752047619048,
+      "contrast": "D_minus_C",
+      "effect_s": 1.6923860888888889,
+      "metric": "mean_time_loss_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 32.664516766666665,
+      "ci_upper_s": 35.25953117063492,
+      "contrast": "C_minus_A",
+      "effect_s": 33.9279601484127,
+      "metric": "mean_time_loss_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 32.62359491111111,
+      "ci_upper_s": 35.32175773095238,
+      "contrast": "D_minus_B",
+      "effect_s": 33.98518163333333,
+      "metric": "mean_time_loss_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": -0.607318798412698,
+      "ci_upper_s": 0.8874670738095244,
+      "contrast": "interaction",
+      "effect_s": 0.05722148492063535,
+      "metric": "mean_time_loss_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 1.8463939611111109,
+      "ci_upper_s": 2.014314971428571,
+      "contrast": "B_minus_A",
+      "effect_s": 1.933878038095238,
+      "metric": "mean_time_loss_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 0.04500684047619038,
+      "ci_upper_s": 1.2674436285714286,
+      "contrast": "D_minus_C",
+      "effect_s": 0.6660604944444443,
+      "metric": "mean_time_loss_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 26.376072168253966,
+      "ci_upper_s": 29.331532765079363,
+      "contrast": "C_minus_A",
+      "effect_s": 27.907200766666666,
+      "metric": "mean_time_loss_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 24.734869356349204,
+      "ci_upper_s": 28.38588413333333,
+      "contrast": "D_minus_B",
+      "effect_s": 26.639383223015873,
+      "metric": "mean_time_loss_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": -1.892581100793651,
+      "ci_upper_s": -0.7021197126984127,
+      "contrast": "interaction",
+      "effect_s": -1.267817543650794,
+      "metric": "mean_time_loss_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 0.15345124523809567,
+      "ci_upper_s": 0.4353289825396831,
+      "contrast": "B_minus_A",
+      "effect_s": 0.2987134341269846,
+      "metric": "mean_time_loss_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -1.6518941452380953,
+      "ci_upper_s": -0.4380022785714287,
+      "contrast": "D_minus_C",
+      "effect_s": -1.0263255944444447,
+      "metric": "mean_time_loss_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -7.997146330952381,
+      "ci_upper_s": -4.407301567460317,
+      "contrast": "C_minus_A",
+      "effect_s": -6.020759381746031,
+      "metric": "mean_time_loss_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -9.239341877777779,
+      "ci_upper_s": -5.653614513492064,
+      "contrast": "D_minus_B",
+      "effect_s": -7.34579841031746,
+      "metric": "mean_time_loss_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -1.9461332531746038,
+      "ci_upper_s": -0.7754934134920639,
+      "contrast": "interaction",
+      "effect_s": -1.325039028571429,
+      "metric": "mean_time_loss_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": 3.04852172063492,
+      "ci_upper_s": 3.273046618253968,
+      "contrast": "B_minus_A",
+      "effect_s": 3.1630481261904757,
+      "metric": "mean_total_delay_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 0.9514881285714288,
+      "ci_upper_s": 4.332729374603172,
+      "contrast": "D_minus_C",
+      "effect_s": 2.5663271738095226,
+      "metric": "mean_total_delay_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 128.63451972936508,
+      "ci_upper_s": 139.66187766666667,
+      "contrast": "C_minus_A",
+      "effect_s": 134.2948538404762,
+      "metric": "mean_total_delay_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 127.18928771746032,
+      "ci_upper_s": 139.5638461904762,
+      "contrast": "D_minus_B",
+      "effect_s": 133.69813288809524,
+      "metric": "mean_total_delay_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": -2.177482945238096,
+      "ci_upper_s": 1.1598750642857136,
+      "contrast": "interaction",
+      "effect_s": -0.5967209523809528,
+      "metric": "mean_total_delay_s",
+      "target": "fixed"
+    },
+    {
+      "ci_lower_s": 1.684010765873016,
+      "ci_upper_s": 1.8869648126984124,
+      "contrast": "B_minus_A",
+      "effect_s": 1.7818971436507933,
+      "metric": "mean_total_delay_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 0.9961908087301555,
+      "ci_upper_s": 4.5351935547619044,
+      "contrast": "D_minus_C",
+      "effect_s": 2.82472577142857,
+      "metric": "mean_total_delay_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 107.44204959999999,
+      "ci_upper_s": 117.68045192460318,
+      "contrast": "C_minus_A",
+      "effect_s": 112.82743871984127,
+      "metric": "mean_total_delay_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 108.13938240714285,
+      "ci_upper_s": 119.04390312301587,
+      "contrast": "D_minus_B",
+      "effect_s": 113.87026734761905,
+      "metric": "mean_total_delay_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": -0.7290395634920634,
+      "ci_upper_s": 2.709580383333335,
+      "contrast": "interaction",
+      "effect_s": 1.0428286277777765,
+      "metric": "mean_total_delay_s",
+      "target": "adjusted"
+    },
+    {
+      "ci_lower_s": 1.942905176984127,
+      "ci_upper_s": 2.1191486992063493,
+      "contrast": "B_minus_A",
+      "effect_s": 2.0389724825396827,
+      "metric": "mean_total_delay_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": -1.296038970634921,
+      "ci_upper_s": 3.7642785468253983,
+      "contrast": "D_minus_C",
+      "effect_s": 1.3135668436507948,
+      "metric": "mean_total_delay_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 108.50939064920635,
+      "ci_upper_s": 118.2603888515873,
+      "contrast": "C_minus_A",
+      "effect_s": 113.21980790952381,
+      "metric": "mean_total_delay_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 107.78506481269842,
+      "ci_upper_s": 117.28054370158729,
+      "contrast": "D_minus_B",
+      "effect_s": 112.49440227063492,
+      "metric": "mean_total_delay_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": -3.3223594904761895,
+      "ci_upper_s": 1.6879315952380967,
+      "contrast": "interaction",
+      "effect_s": -0.7254056388888875,
+      "metric": "mean_total_delay_s",
+      "target": "actuated"
+    },
+    {
+      "ci_lower_s": 0.11285285396825422,
+      "ci_upper_s": 0.3914064976190478,
+      "contrast": "B_minus_A",
+      "effect_s": 0.25707533888888906,
+      "metric": "mean_total_delay_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -4.6798793380952395,
+      "ci_upper_s": 1.500703299206354,
+      "contrast": "D_minus_C",
+      "effect_s": -1.511158927777775,
+      "metric": "mean_total_delay_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -2.268198734126984,
+      "ci_upper_s": 3.3209730904761883,
+      "contrast": "C_minus_A",
+      "effect_s": 0.39236918968253864,
+      "metric": "mean_total_delay_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -4.230829784126982,
+      "ci_upper_s": 1.8021038658730173,
+      "contrast": "D_minus_B",
+      "effect_s": -1.3758650769841256,
+      "metric": "mean_total_delay_s",
+      "target": "actuated_minus_adjusted"
+    },
+    {
+      "ci_lower_s": -4.913764026190476,
+      "ci_upper_s": 1.135499993650798,
+      "contrast": "interaction",
+      "effect_s": -1.7682342666666642,
+      "metric": "mean_total_delay_s",
+      "target": "actuated_minus_adjusted"
+    }
+  ],
+  "fairness": [
+    {
+      "approach_mean_time_loss_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "E",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "105",
+        "mean_depart_delay_s": "234.78311904761904",
+        "mean_depart_delay_s_minus_adjusted": "41.479047619047606",
+        "mean_depart_delay_s_minus_fixed": "63.13809523809522",
+        "mean_time_loss_s": "240.59724285714285",
+        "mean_time_loss_s_minus_adjusted": "-1.269660952380974",
+        "mean_time_loss_s_minus_fixed": "19.66256761904762",
+        "mean_total_delay_s": "475.3803619047619",
+        "mean_total_delay_s_minus_adjusted": "40.20938666666666",
+        "mean_total_delay_s_minus_fixed": "82.80066285714287",
+        "mean_waiting_s": "225.21904761904761",
+        "mean_waiting_s_minus_adjusted": "-0.15904761904764086",
+        "mean_waiting_s_minus_fixed": "20.108571428571423",
+        "min_vehicles_per_seed": "105",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "513.4",
+        "p95_waiting_s_minus_adjusted": "79.5",
+        "p95_waiting_s_minus_fixed": "105.09999999999997",
+        "pattern": "two_adjacent",
+        "planned_trips": "1050",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "approach_mean_time_loss_s_scenarios": 14,
+      "approach_mean_total_delay_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "E",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "105",
+        "mean_depart_delay_s": "234.78311904761904",
+        "mean_depart_delay_s_minus_adjusted": "41.479047619047606",
+        "mean_depart_delay_s_minus_fixed": "63.13809523809522",
+        "mean_time_loss_s": "240.59724285714285",
+        "mean_time_loss_s_minus_adjusted": "-1.269660952380974",
+        "mean_time_loss_s_minus_fixed": "19.66256761904762",
+        "mean_total_delay_s": "475.3803619047619",
+        "mean_total_delay_s_minus_adjusted": "40.20938666666666",
+        "mean_total_delay_s_minus_fixed": "82.80066285714287",
+        "mean_waiting_s": "225.21904761904761",
+        "mean_waiting_s_minus_adjusted": "-0.15904761904764086",
+        "mean_waiting_s_minus_fixed": "20.108571428571423",
+        "min_vehicles_per_seed": "105",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "513.4",
+        "p95_waiting_s_minus_adjusted": "79.5",
+        "p95_waiting_s_minus_fixed": "105.09999999999997",
+        "pattern": "two_adjacent",
+        "planned_trips": "1050",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "approach_mean_total_delay_s_scenarios": 15,
+      "approach_p95_waiting_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "E",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "105",
+        "mean_depart_delay_s": "234.78311904761904",
+        "mean_depart_delay_s_minus_adjusted": "41.479047619047606",
+        "mean_depart_delay_s_minus_fixed": "63.13809523809522",
+        "mean_time_loss_s": "240.59724285714285",
+        "mean_time_loss_s_minus_adjusted": "-1.269660952380974",
+        "mean_time_loss_s_minus_fixed": "19.66256761904762",
+        "mean_total_delay_s": "475.3803619047619",
+        "mean_total_delay_s_minus_adjusted": "40.20938666666666",
+        "mean_total_delay_s_minus_fixed": "82.80066285714287",
+        "mean_waiting_s": "225.21904761904761",
+        "mean_waiting_s_minus_adjusted": "-0.15904761904764086",
+        "mean_waiting_s_minus_fixed": "20.108571428571423",
+        "min_vehicles_per_seed": "105",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "513.4",
+        "p95_waiting_s_minus_adjusted": "79.5",
+        "p95_waiting_s_minus_fixed": "105.09999999999997",
+        "pattern": "two_adjacent",
+        "planned_trips": "1050",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "approach_p95_waiting_s_scenarios": 18,
+      "baseline": "fixed",
+      "improved_scenarios": 57,
+      "movement_mean_time_loss_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "right",
+        "group_type": "movement",
+        "max_vehicles_per_seed": "114",
+        "mean_depart_delay_s": "245.46905959546217",
+        "mean_depart_delay_s_minus_adjusted": "-2.183130347381791",
+        "mean_depart_delay_s_minus_fixed": "-16.07281495236066",
+        "mean_time_loss_s": "105.84013832815624",
+        "mean_time_loss_s_minus_adjusted": "-2.0745090293746102",
+        "mean_time_loss_s_minus_fixed": "0.05724528239358051",
+        "mean_total_delay_s": "351.3091979236184",
+        "mean_total_delay_s_minus_adjusted": "-4.257639376756401",
+        "mean_total_delay_s_minus_fixed": "-16.01556966996708",
+        "mean_waiting_s": "93.21154084812967",
+        "mean_waiting_s_minus_adjusted": "-1.3251661393116905",
+        "mean_waiting_s_minus_fixed": "0.7255880775058472",
+        "min_vehicles_per_seed": "94",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "323.6",
+        "p95_waiting_s_minus_adjusted": "8.200000000000045",
+        "p95_waiting_s_minus_fixed": "10.200000000000045",
+        "pattern": "two_adjacent",
+        "planned_trips": "1030",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "movement_mean_time_loss_s_scenarios": 1,
+      "movement_mean_total_delay_s_largest": null,
+      "movement_mean_total_delay_s_scenarios": 0,
+      "movement_p95_waiting_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "straight",
+        "group_type": "movement",
+        "max_vehicles_per_seed": "519",
+        "mean_depart_delay_s": "239.57883838404018",
+        "mean_depart_delay_s_minus_adjusted": "0.9344974120170662",
+        "mean_depart_delay_s_minus_fixed": "-10.415338432819908",
+        "mean_time_loss_s": "106.79607760310186",
+        "mean_time_loss_s_minus_adjusted": "-2.6636535682929576",
+        "mean_time_loss_s_minus_fixed": "-1.1081360075887972",
+        "mean_total_delay_s": "346.374915987142",
+        "mean_total_delay_s_minus_adjusted": "-1.7291561562759057",
+        "mean_total_delay_s_minus_fixed": "-11.523474440408734",
+        "mean_waiting_s": "93.9333660765121",
+        "mean_waiting_s_minus_adjusted": "-1.7942071080302497",
+        "mean_waiting_s_minus_fixed": "-0.2707094756624997",
+        "min_vehicles_per_seed": "476",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "307.1",
+        "p95_waiting_s_minus_adjusted": "8.400000000000034",
+        "p95_waiting_s_minus_fixed": "30.100000000000023",
+        "pattern": "two_adjacent",
+        "planned_trips": "4938",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "movement_p95_waiting_s_scenarios": 4,
+      "p95_waiting_s_scenarios": 3,
+      "worst_approach_mean_time_loss_s_scenarios": 1
+    },
+    {
+      "approach_mean_time_loss_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "W",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "210",
+        "mean_depart_delay_s": "46.74680857142857",
+        "mean_depart_delay_s_minus_adjusted": "27.402380952380955",
+        "mean_depart_delay_s_minus_fixed": "-27.705238095238087",
+        "mean_time_loss_s": "77.44620952380953",
+        "mean_time_loss_s_minus_adjusted": "17.53449904761905",
+        "mean_time_loss_s_minus_fixed": "-9.497565714285713",
+        "mean_total_delay_s": "124.1930180952381",
+        "mean_total_delay_s_minus_adjusted": "44.93688",
+        "mean_total_delay_s_minus_fixed": "-37.2028038095238",
+        "mean_waiting_s": "65.0747619047619",
+        "mean_waiting_s_minus_adjusted": "16.699523809523804",
+        "mean_waiting_s_minus_fixed": "-8.19285714285715",
+        "min_vehicles_per_seed": "210",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "128.1",
+        "p95_waiting_s_minus_adjusted": "19.099999999999994",
+        "p95_waiting_s_minus_fixed": "-12.800000000000011",
+        "pattern": "three_busy",
+        "planned_trips": "2100",
+        "scenario": "core_D_three_busy_high",
+        "volume_vph": "2800"
+      },
+      "approach_mean_time_loss_s_scenarios": 6,
+      "approach_mean_total_delay_s_largest": {
+        "case": "C",
+        "controller": "actuated",
+        "group": "N",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "175",
+        "mean_depart_delay_s": "487.088148",
+        "mean_depart_delay_s_minus_adjusted": "119.82685714285714",
+        "mean_depart_delay_s_minus_fixed": "16.39371428571428",
+        "mean_time_loss_s": "142.35128742857142",
+        "mean_time_loss_s_minus_adjusted": "4.468011999999987",
+        "mean_time_loss_s_minus_fixed": "-3.338077714285731",
+        "mean_total_delay_s": "629.4394354285714",
+        "mean_total_delay_s_minus_adjusted": "124.29486914285712",
+        "mean_total_delay_s_minus_fixed": "13.055636571428522",
+        "mean_waiting_s": "128.76057142857144",
+        "mean_waiting_s_minus_adjusted": "5.808000000000007",
+        "mean_waiting_s_minus_fixed": "-2.4108571428571395",
+        "min_vehicles_per_seed": "175",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "366.3",
+        "p95_waiting_s_minus_adjusted": "52.60000000000002",
+        "p95_waiting_s_minus_fixed": "1.1999999999999886",
+        "pattern": "balanced",
+        "planned_trips": "1750",
+        "scenario": "core_C_balanced_high",
+        "volume_vph": "2800"
+      },
+      "approach_mean_total_delay_s_scenarios": 6,
+      "approach_p95_waiting_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "E",
+        "group_type": "approach",
+        "max_vehicles_per_seed": "105",
+        "mean_depart_delay_s": "234.78311904761904",
+        "mean_depart_delay_s_minus_adjusted": "41.479047619047606",
+        "mean_depart_delay_s_minus_fixed": "63.13809523809522",
+        "mean_time_loss_s": "240.59724285714285",
+        "mean_time_loss_s_minus_adjusted": "-1.269660952380974",
+        "mean_time_loss_s_minus_fixed": "19.66256761904762",
+        "mean_total_delay_s": "475.3803619047619",
+        "mean_total_delay_s_minus_adjusted": "40.20938666666666",
+        "mean_total_delay_s_minus_fixed": "82.80066285714287",
+        "mean_waiting_s": "225.21904761904761",
+        "mean_waiting_s_minus_adjusted": "-0.15904761904764086",
+        "mean_waiting_s_minus_fixed": "20.108571428571423",
+        "min_vehicles_per_seed": "105",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "513.4",
+        "p95_waiting_s_minus_adjusted": "79.5",
+        "p95_waiting_s_minus_fixed": "105.09999999999997",
+        "pattern": "two_adjacent",
+        "planned_trips": "1050",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "approach_p95_waiting_s_scenarios": 11,
+      "baseline": "adjusted",
+      "improved_scenarios": 54,
+      "movement_mean_time_loss_s_largest": null,
+      "movement_mean_time_loss_s_scenarios": 0,
+      "movement_mean_total_delay_s_largest": null,
+      "movement_mean_total_delay_s_scenarios": 0,
+      "movement_p95_waiting_s_largest": {
+        "case": "D",
+        "controller": "actuated",
+        "group": "left",
+        "group_type": "movement",
+        "max_vehicles_per_seed": "120",
+        "mean_depart_delay_s": "240.94623890529803",
+        "mean_depart_delay_s_minus_adjusted": "-5.6564356683874735",
+        "mean_depart_delay_s_minus_fixed": "-14.459985543983777",
+        "mean_time_loss_s": "112.88600418093634",
+        "mean_time_loss_s_minus_adjusted": "-4.32457150588985",
+        "mean_time_loss_s_minus_fixed": "-2.58937639595365",
+        "mean_total_delay_s": "353.83224308623437",
+        "mean_total_delay_s_minus_adjusted": "-9.981007174277352",
+        "mean_total_delay_s_minus_fixed": "-17.0493619399374",
+        "mean_waiting_s": "99.70599876925739",
+        "mean_waiting_s_minus_adjusted": "-3.326051940762909",
+        "mean_waiting_s_minus_fixed": "-1.7200416172207866",
+        "min_vehicles_per_seed": "84",
+        "nonempty_seeds": "10",
+        "p95_waiting_s": "340.0",
+        "p95_waiting_s_minus_adjusted": "23.600000000000023",
+        "p95_waiting_s_minus_fixed": "22.600000000000023",
+        "pattern": "two_adjacent",
+        "planned_trips": "1032",
+        "scenario": "core_D_two_adjacent_high",
+        "volume_vph": "2800"
+      },
+      "movement_p95_waiting_s_scenarios": 4,
+      "p95_waiting_s_scenarios": 4,
+      "worst_approach_mean_time_loss_s_scenarios": 0
+    }
+  ],
+  "flag_counts": {
+    "delay_ranking_reversal": 8,
+    "highest_controller_mean": 6,
+    "largest_adjacent_rate_increase": 3,
+    "seed_iqr": 218
+  },
+  "grid_comparisons": [
+    {
+      "all_ten_improved": 54,
+      "ci_lower_s": -14.262160385912699,
+      "ci_upper_s": -12.61267628015873,
+      "comparison": "actuated_minus_fixed",
+      "effect_s": -13.540631661309524,
+      "improved": 59,
+      "improved_pairs": 585,
+      "metric": "mean_time_loss_s",
+      "negative_intervals": 58,
+      "positive_intervals": 0,
+      "reduction_percent": 36.56098103836083,
+      "tied": 0,
+      "worse": 1
+    },
+    {
+      "all_ten_improved": 52,
+      "ci_lower_s": -22.53678148392857,
+      "ci_upper_s": -19.129831489484125,
+      "comparison": "actuated_minus_fixed",
+      "effect_s": -21.033535232738096,
+      "improved": 57,
+      "improved_pairs": 573,
+      "metric": "mean_total_delay_s",
+      "negative_intervals": 56,
+      "positive_intervals": 0,
+      "reduction_percent": 23.80657784397855,
+      "tied": 0,
+      "worse": 3
+    },
+    {
+      "all_ten_improved": 53,
+      "ci_lower_s": -11.902268653968253,
+      "ci_upper_s": -9.965963456150794,
+      "comparison": "actuated_minus_adjusted",
+      "effect_s": -10.919970527777778,
+      "improved": 60,
+      "improved_pairs": 587,
+      "metric": "mean_time_loss_s",
+      "negative_intervals": 58,
+      "positive_intervals": 0,
+      "reduction_percent": 31.73018729137629,
+      "tied": 0,
+      "worse": 0
+    },
+    {
+      "all_ten_improved": 48,
+      "ci_lower_s": -8.997568473214287,
+      "ci_upper_s": -6.392546553174603,
+      "comparison": "actuated_minus_adjusted",
+      "effect_s": -7.860490765873016,
+      "improved": 54,
+      "improved_pairs": 539,
+      "metric": "mean_total_delay_s",
+      "negative_intervals": 52,
+      "positive_intervals": 2,
+      "reduction_percent": 10.45573689404475,
+      "tied": 0,
+      "worse": 6
+    },
+    {
+      "all_ten_improved": 13,
+      "ci_lower_s": -3.3939586347222224,
+      "ci_upper_s": -1.7945300267857145,
+      "comparison": "adjusted_minus_fixed",
+      "effect_s": -2.6206611335317462,
+      "improved": 30,
+      "improved_pairs": 284,
+      "metric": "mean_time_loss_s",
+      "negative_intervals": 21,
+      "positive_intervals": 4,
+      "reduction_percent": 7.076031931715447,
+      "tied": 19,
+      "worse": 11
+    },
+    {
+      "all_ten_improved": 17,
+      "ci_lower_s": -14.06781165873016,
+      "ci_upper_s": -12.324827198214285,
+      "comparison": "adjusted_minus_fixed",
+      "effect_s": -13.173044466865079,
+      "improved": 35,
+      "improved_pairs": 318,
+      "metric": "mean_total_delay_s",
+      "negative_intervals": 24,
+      "positive_intervals": 1,
+      "reduction_percent": 14.909766954177863,
+      "tied": 19,
+      "worse": 6
+    }
+  ],
+  "monotonic_rate_profiles": {
+    "actuated/mean_time_loss_s": 20,
+    "actuated/mean_total_delay_s": 20,
+    "adjusted/mean_time_loss_s": 20,
+    "adjusted/mean_total_delay_s": 20,
+    "fixed/mean_time_loss_s": 20,
+    "fixed/mean_total_delay_s": 20
+  },
+  "opposite_minus_adjacent": [
+    {
+      "case": "A",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 0.15193933333333298,
+      "rate": 600
+    },
+    {
+      "case": "A",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -2.118759333333333,
+      "rate": 600
+    },
+    {
+      "case": "A",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": 0.24652533333333349,
+      "rate": 600
+    },
+    {
+      "case": "A",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 0.36046400000000034,
+      "rate": 1600
+    },
+    {
+      "case": "A",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -3.5977060000000023,
+      "rate": 1600
+    },
+    {
+      "case": "A",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -1.1542705,
+      "rate": 1600
+    },
+    {
+      "case": "A",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": -0.7317548571428567,
+      "rate": 2800
+    },
+    {
+      "case": "A",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -8.468144000000002,
+      "rate": 2800
+    },
+    {
+      "case": "A",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -11.162569857142858,
+      "rate": 2800
+    },
+    {
+      "case": "B",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": -0.0013666666666676264,
+      "rate": 600
+    },
+    {
+      "case": "B",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -2.170206666666667,
+      "rate": 600
+    },
+    {
+      "case": "B",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -0.3136380000000001,
+      "rate": 600
+    },
+    {
+      "case": "B",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 0.4863497499999987,
+      "rate": 1600
+    },
+    {
+      "case": "B",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -3.5551372499999996,
+      "rate": 1600
+    },
+    {
+      "case": "B",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -1.1697182499999998,
+      "rate": 1600
+    },
+    {
+      "case": "B",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": -1.3714474285714289,
+      "rate": 2800
+    },
+    {
+      "case": "B",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -13.946601999999995,
+      "rate": 2800
+    },
+    {
+      "case": "B",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -14.549189285714286,
+      "rate": 2800
+    },
+    {
+      "case": "C",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 0.6436753333333307,
+      "rate": 600
+    },
+    {
+      "case": "C",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -2.250880666666669,
+      "rate": 600
+    },
+    {
+      "case": "C",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": 0.5335486666666673,
+      "rate": 600
+    },
+    {
+      "case": "C",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 84.51788375,
+      "rate": 1600
+    },
+    {
+      "case": "C",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -2.3062344999999986,
+      "rate": 1600
+    },
+    {
+      "case": "C",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": 0.7023072500000005,
+      "rate": 1600
+    },
+    {
+      "case": "C",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 156.21915271428577,
+      "rate": 2800
+    },
+    {
+      "case": "C",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -16.348269428571427,
+      "rate": 2800
+    },
+    {
+      "case": "C",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -13.761193714285696,
+      "rate": 2800
+    },
+    {
+      "case": "D",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 0.44778666666666567,
+      "rate": 600
+    },
+    {
+      "case": "D",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -2.5113486666666667,
+      "rate": 600
+    },
+    {
+      "case": "D",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": -0.10988533333333272,
+      "rate": 600
+    },
+    {
+      "case": "D",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 97.1479005,
+      "rate": 1600
+    },
+    {
+      "case": "D",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": 1.9302935000000012,
+      "rate": 1600
+    },
+    {
+      "case": "D",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": 1.457878000000001,
+      "rate": 1600
+    },
+    {
+      "case": "D",
+      "controller": "fixed",
+      "opposite_minus_adjacent_s": 150.6492757142857,
+      "rate": 2800
+    },
+    {
+      "case": "D",
+      "controller": "adjusted",
+      "opposite_minus_adjacent_s": -5.410845285714288,
+      "rate": 2800
+    },
+    {
+      "case": "D",
+      "controller": "actuated",
+      "opposite_minus_adjacent_s": 7.1493601428571765,
+      "rate": 2800
+    }
+  ],
+  "scenario_split_counts": {
+    "24": 13,
+    "30": 17,
+    "36": 2,
+    "38": 4,
+    "42": 19,
+    "46": 5
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "pdf_pages": 5,
+  "body_font": "Times New Roman 11.5 pt",
+  "pdf_fonts_embedded": true,
+  "figures": 2,
+  "tables": 1,
+  "section_word_counts": {
+    "Abstract": 120,
+    "1. Introduction and research questions": 231,
+    "2. Methods": 416,
+    "3. Results": 344,
+    "4. Discussion and limitations": 239,
+    "5. Conclusion": 76
+  },
+  "total_body_words": 1426,
+  "complete_text_blocks_verified": 35,
+  "numeric_displays_cross_checked": 35,
+  "local_html_links_checked": 153,
+  "pdf_links": "Three unique external references",
+  "docx_validation": "ZIP integrity, all XML parts, manuscript text, table cells, images, font settings, page breaks",
+  "layout_review": "All five PDF pages visually inspected; figures legible; no clipping or overflow",
+  "limitation": "DOCX could not be rendered by LibreOffice in this environment; PDF is the verified layout",
+  "artifact_sha256": {
+    "traffic_signal_mini_study.pdf": "74086f2093b91a78a46658900f9b4934bdce724a783c85e11f7513fbc5bd9760",
+    "traffic_signal_mini_study.docx": "4e1ba0f01037762fdd9bfcefb24fa835ac3924da3b9eb65210564dd0fbccc650",
+    "traffic_signal_mini_study.md": "5cb8d15a653d98f23559d6c4afbce2296469b3d3318b4ac46ef15540ca2c799d"
+  }
+}

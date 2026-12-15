@@ -1,0 +1,27 @@
+{
+  "audited_runs": 3420,
+  "checks": [
+    "source/output hashes",
+    "regenerated demand and route XML",
+    "planned/actual trip accounting",
+    "raw trip means, total delay, waiting and p95",
+    "throughput",
+    "saved queue samples and summaries",
+    "FCD queue recount for seed 1 actuated in all 60 scenarios",
+    "actual phase durations",
+    "same inputs across controllers and matched A-D factors",
+    "separate-seed adjusted selection",
+    "CSV row counts and paired mean differences"
+  ],
+  "evaluation_runs": 1800,
+  "incomplete_evaluation_runs": 0,
+  "invalid_evaluation_runs": [],
+  "invalid_preparation_runs": 0,
+  "matched_controller_triplets": 600,
+  "note": "Technical checks do not establish calibration to real-world intersections.",
+  "preparation_runs": 1620,
+  "reproducible_demand_inputs": 780,
+  "scope": "60 core scenarios, three controllers, ten evaluation seeds",
+  "warning_lines": 0,
+  "warning_types": {}
+}

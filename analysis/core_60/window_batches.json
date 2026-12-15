@@ -1,0 +1,45 @@
+{
+  "extended_overload_drain": {
+    "evaluation_runs": 30,
+    "evaluation_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "frozen_original_split": true,
+    "root": "study_runs/followups/extended_overload_drain/0026884dc2142eaa",
+    "scenario_ids": [
+      "extra_overload"
+    ],
+    "tuning_runs": 0
+  },
+  "longer_observation": {
+    "evaluation_runs": 60,
+    "evaluation_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "frozen_original_split": false,
+    "root": "study_runs/followups/longer_observation/28422c56660fae09",
+    "scenario_ids": [
+      "core_D_three_busy_high",
+      "core_C_one_busy_high"
+    ],
+    "tuning_runs": 54
+  }
+}

@@ -1,0 +1,8 @@
+/.venv/
+/study_runs/
+/reproduced/
+/analysis/core_60/diagnostic_replays/
+__pycache__/
+*.py[cod]
+.DS_Store
+.~lock.*

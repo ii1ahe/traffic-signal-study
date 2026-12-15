@@ -1,0 +1,14 @@
+<configuration>
+    <input>
+        <net-file value="intersection.net.xml"/>
+        <route-files value="intersection.rou.xml"/>
+	<additional-files value="tuned_fixed.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="900"/>
+    </time>
+    <output>
+        <tripinfo-output value="results/fixed_tuned_busy_west.xml"/>
+    </output>
+</configuration>

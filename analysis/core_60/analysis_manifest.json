@@ -1,0 +1,54 @@
+{
+  "analysis_python_version": "3.14.8",
+  "bootstrap": {
+    "interpretation": "exploratory pointwise intervals",
+    "percentile": "nearest rank",
+    "resamples": 2000,
+    "rng_seed": 293
+  },
+  "code_sha256": {
+    "scripts/analysis_followup_reporting.py": "b4f8c589c43f6da5ac8e5fc0c2c54aeab6d209adf5fbf3e01d944751aafe3739",
+    "scripts/analyze_core.py": "6052aa4577c3878c5a63cb59ccd9cfb2b58a8535d3959c84799514d9cb998a38",
+    "scripts/diagnose_core.py": "9a2a9c06edfcd9516a42f25a5804a5b90c5a570613ba30e6192e47606088ccf1",
+    "scripts/plot_core_analysis.py": "db840ae158c1caed13acd11b41e9f10cc1515e7f88ffca77d85c20fdae441a2d",
+    "scripts/run_analysis_followups.py": "d9254450ed6a3d94f4a81249c32a63178ad49d3997a9845b0bdddb9602541fd0",
+    "scripts/run_window_sensitivity.py": "0dc7ec1ab3a2af76fe96ea7cffd7a4e642a175f751feb44ec7d3c24a5e37a119",
+    "scripts/summarize_analysis_followups.py": "a026ca74a8339f6d0ae6ae830c606a49fe17932f0e0abb17c04d73fc1b72bd68",
+    "scripts/verify_core_analysis.py": "b1fda9157209293cca17a425cfe9ea8208c8b1fc04e1d7c2689471fccdc02cf3",
+    "scripts/write_analysis_report.py": "700f374a2a85d2231e4db97c29af71724febf71da3647a8f3e6b62c767789355"
+  },
+  "commands_from_project_root": [
+    ".venv/bin/python scripts/analyze_core.py",
+    ".venv/bin/python scripts/diagnose_core.py",
+    "MPLCONFIGDIR=/tmp/surf-mpl python2 scripts/plot_core_analysis.py",
+    ".venv/bin/python scripts/run_analysis_followups.py",
+    ".venv/bin/python scripts/run_window_sensitivity.py",
+    ".venv/bin/python scripts/summarize_analysis_followups.py",
+    ".venv/bin/python scripts/write_analysis_report.py",
+    ".venv/bin/python scripts/verify_core_analysis.py"
+  ],
+  "exclusions": [],
+  "generated_utc": "2026-11-23T03:58:31.857280+00:00",
+  "grouping": "Equal scenario and seed weights. One seed block per evaluation seed.",
+  "input_root": "data/core_snapshot",
+  "input_sha256": {
+    "provenance.json": "9ca5a60c3ec1c45ef03a8a2d6e60f048a6d2fe5943501e0eedf4fa05a585e1de",
+    "reports/controller_summary.csv": "045b531f8849a9f46a0ba08cd1a173b4d1f152c0c3f3a169259f7ae20deb3cfd",
+    "reports/core_audit.json": "0d406c64019be6692c0248ec2502bb38975182260932f5aeaa00cfe32271bd3a",
+    "reports/core_results_readable.csv": "72bee31a81c78982bafbc054f33d865fad75a68ee5d8ec939dfb9c2ada934911",
+    "reports/excluded_comparisons.csv": "1b9bb4ce44b6cf08b5ea293a70b53e4e66d3a27ff3839d980d4c2ec1b05542c0",
+    "reports/group_summary.csv": "5a4bc5fa33773984b2185764345925f836f392b485c6e294dcb59151cae082cf",
+    "reports/paired_comparisons.csv": "7f93d943495a1da97a565e56e3b86fa15bbc6b262a641a5529e9e913078301e0",
+    "reports/run_summary.csv": "fec61a0f665652e10059412041ad01dd6c6b37e16b9497582b115fbb037d1a05",
+    "scenario_catalog.json": "269fa868bbb3b146121b8011e76704ab681f85252af3eca9526705410864c25c"
+  },
+  "pdf_renderer": "Chromium 154.0.8037.97 Arch Linux",
+  "plot_environment": "('2.7.18', '2.2.4')",
+  "python": "3.14.8 (main, Oct  2 2026, 10:23:31) [GCC 16.2.1 20260810]",
+  "report_exports": {
+    "findings_report.html": "83239ad5a22c8812ad45f92ecf38306fe2c48ace5e36754817e43ccf8661a2dc",
+    "findings_report.pdf": "8f5cb01bcf6bf293f640c0ddfc1ecc3023bed9aef26dbde461c6b6c45b1213c8",
+    "tables.html": "53e7eb8278a9f4551af91515d59579d6dec75bd895b0cbc1c208a6f262817847"
+  },
+  "simulation_version": "Eclipse SUMO sumo 1.28.0"
+}

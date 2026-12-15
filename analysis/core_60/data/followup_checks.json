@@ -1,0 +1,32 @@
+{
+  "extended_overload_drain": {
+    "evaluation_runs": 30,
+    "incomplete_cohorts": 0,
+    "invalid_evaluations": 0,
+    "preparation_runs": 0
+  },
+  "fresh_seeds": {
+    "evaluation_runs": 480,
+    "incomplete_cohorts": 0,
+    "invalid_evaluations": 0,
+    "preparation_runs": 0
+  },
+  "longer_observation": {
+    "evaluation_runs": 60,
+    "incomplete_cohorts": 10,
+    "invalid_evaluations": 0,
+    "preparation_runs": 54
+  },
+  "supplemental": {
+    "evaluation_runs": 270,
+    "incomplete_cohorts": 30,
+    "invalid_evaluations": 0,
+    "preparation_runs": 243
+  },
+  "wider_split": {
+    "evaluation_runs": 120,
+    "incomplete_cohorts": 0,
+    "invalid_evaluations": 0,
+    "preparation_runs": 66
+  }
+}

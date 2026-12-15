@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-21",
+  "sumo_version": "1.28.0",
+  "automated_tests": {
+    "command": "bash experiments/commands.sh test",
+    "passed": 16
+  },
+  "shell_syntax_check": "passed",
+  "scope": "Software verification and a limited pilot, not a completed comparative study.",
+  "batches": [
+    {
+      "kind": "pilot",
+      "root": "study_runs/86c67c62538ceb20",
+      "evaluation_runs": 9,
+      "tuning_runs": 27,
+      "scenarios": [
+        "core_D_balanced_medium"
+      ],
+      "valid_simulations": 36,
+      "incomplete_evaluation_runs": 0,
+      "raw_output_hashes_verified": true,
+      "independent_trip_count_and_mean_audit": "passed",
+      "exact_controller_input_pairing": "passed",
+      "pilot_metrics": {
+        "fixed": {
+          "mean_time_loss_s_across_seeds": 31.8143575,
+          "seeds": [
+            1,
+            2,
+            3
+          ],
+          "ns_green_seconds": null
+        },
+        "adjusted": {
+          "mean_time_loss_s_across_seeds": 31.104084166666667,
+          "seeds": [
+            1,
+            2,
+            3
+          ],
+          "ns_green_seconds": 38
+        },
+        "actuated": {
+          "mean_time_loss_s_across_seeds": 20.101641666666666,
+          "seeds": [
+            1,
+            2,
+            3
+          ],
+          "ns_green_seconds": null
+        }
+      }
+    },
+    {
+      "kind": "short_validation",
+      "root": "study_runs/validation/723a27b5eeadacfd",
+      "evaluation_runs": 57,
+      "tuning_runs": 78,
+      "scenarios": [
+        "core_A_balanced_low",
+        "core_B_balanced_low",
+        "core_C_two_adjacent_high",
+        "core_D_two_adjacent_high",
+        "extra_direction_shift",
+        "extra_empty_south",
+        "extra_grouped_arrivals",
+        "extra_left_heavy",
+        "extra_overload",
+        "extra_regular_arrivals",
+        "extra_right_heavy",
+        "extra_sparse",
+        "extra_surge"
+      ],
+      "valid_simulations": 135,
+      "incomplete_evaluation_runs": 6,
+      "raw_output_hashes_verified": true,
+      "independent_trip_count_and_mean_audit": "passed",
+      "exact_controller_input_pairing": "passed",
+      "pilot_metrics": {}
+    }
+  ]
+}

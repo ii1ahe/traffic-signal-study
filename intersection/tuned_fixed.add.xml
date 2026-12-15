@@ -1,0 +1,11 @@
+<additional>
+	<tlLogic id="C" type="static" programID="EW46" offset="0">
+		<phase duration="38" state="GGggrrrrGGggrrrr"/>
+		<phase duration="3" state="yyyyrrrryyyyrrrr"/>
+		<phase duration="46" state="rrrrGGggrrrrGGgg"/>
+		<phase duration="3" state="rrrryyyyrrrryyyy"/>
+	</tlLogic>
+	<timedEvent type="SaveTLSSwitchStates" source="C"
+		    dest="results/tuned_fixed_phases.xml"/>
+</additional>
+

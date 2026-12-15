@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "complete unique factor grid and coverage",
+    "matched demand checksums",
+    "planned/measured cohorts and audit flags",
+    "finite nonnegative metrics and additive delay",
+    "run CSV agrees with saved metrics",
+    "existing means and seed SDs reproduced",
+    "existing paired means and confidence limits reproduced",
+    "equal scenario weights",
+    "group cohort matching and empty group handling"
+  ],
+  "core_runs": 1800,
+  "delivery_checks": {
+    "diagnostic_figures": 10,
+    "followup_evaluations": 960,
+    "followup_preparation_runs": 363,
+    "logical_tables": 20,
+    "main_figures": 14,
+    "plotted_values_compared": 5112,
+    "status": "passed",
+    "verified": [
+      "independent Decimal regrouping and percentage denominators",
+      "seed-level contrasts and approach summaries",
+      "supported headline and follow-up claims",
+      "CSV to plotted-data agreement",
+      "all report links and figure formats"
+    ]
+  },
+  "matched_triplets": 600,
+  "scenarios": 60,
+  "status": "passed"
+}

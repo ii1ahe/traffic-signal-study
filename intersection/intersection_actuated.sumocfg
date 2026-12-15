@@ -1,0 +1,13 @@
+<configuration>
+    <input>
+        <net-file value="intersection_actuated.net.xml"/>
+        <route-files value="intersection.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="900"/>
+    </time>
+    <output>
+        <tripinfo-output value="results/actuated_busy_west.xml"/>
+    </output>
+</configuration>

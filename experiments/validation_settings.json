@@ -1,0 +1,16 @@
+{
+  "warmup_seconds": 30,
+  "measurement_seconds": 120,
+  "max_drain_seconds": 300,
+  "step_seconds": 1,
+  "volumes_vph": {"low": 600, "medium": 1600, "high": 2800},
+  "speed_mean": 1.0,
+  "speed_sd": 0.1,
+  "speed_min": 0.8,
+  "speed_max": 1.2,
+  "turn_probabilities": {"straight": 0.70, "left": 0.15, "right": 0.15},
+  "tuning_seeds": [10001, 10002],
+  "ns_green_candidates": [30, 42, 54],
+  "recovery_window_seconds": 10,
+  "recovery_hold_seconds": 10
+}

@@ -1,0 +1,623 @@
+{
+  "core_A_balanced_high": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_balanced_high",
+    "pattern": "balanced",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_balanced_low": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_balanced_low",
+    "pattern": "balanced",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_balanced_medium": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_balanced_medium",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_one_busy_high": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_one_busy_high",
+    "pattern": "one_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_one_busy_low": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_one_busy_low",
+    "pattern": "one_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_one_busy_medium": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_one_busy_medium",
+    "pattern": "one_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_three_busy_high": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_three_busy_high",
+    "pattern": "three_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_three_busy_low": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_three_busy_low",
+    "pattern": "three_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_three_busy_medium": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_three_busy_medium",
+    "pattern": "three_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_adjacent_high": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_adjacent_high",
+    "pattern": "two_adjacent",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_adjacent_low": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_adjacent_low",
+    "pattern": "two_adjacent",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_adjacent_medium": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_adjacent_medium",
+    "pattern": "two_adjacent",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_opposite_high": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_opposite_high",
+    "pattern": "two_opposite",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_opposite_low": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_opposite_low",
+    "pattern": "two_opposite",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_A_two_opposite_medium": {
+    "arrival": "random",
+    "case": "A",
+    "id": "core_A_two_opposite_medium",
+    "pattern": "two_opposite",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_balanced_high": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_balanced_high",
+    "pattern": "balanced",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_balanced_low": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_balanced_low",
+    "pattern": "balanced",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_balanced_medium": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_balanced_medium",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_one_busy_high": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_one_busy_high",
+    "pattern": "one_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_one_busy_low": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_one_busy_low",
+    "pattern": "one_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_one_busy_medium": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_one_busy_medium",
+    "pattern": "one_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_three_busy_high": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_three_busy_high",
+    "pattern": "three_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_three_busy_low": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_three_busy_low",
+    "pattern": "three_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_three_busy_medium": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_three_busy_medium",
+    "pattern": "three_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_adjacent_high": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_adjacent_high",
+    "pattern": "two_adjacent",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_adjacent_low": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_adjacent_low",
+    "pattern": "two_adjacent",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_adjacent_medium": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_adjacent_medium",
+    "pattern": "two_adjacent",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_opposite_high": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_opposite_high",
+    "pattern": "two_opposite",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_opposite_low": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_opposite_low",
+    "pattern": "two_opposite",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_B_two_opposite_medium": {
+    "arrival": "random",
+    "case": "B",
+    "id": "core_B_two_opposite_medium",
+    "pattern": "two_opposite",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_balanced_high": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_balanced_high",
+    "pattern": "balanced",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_balanced_low": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_balanced_low",
+    "pattern": "balanced",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_balanced_medium": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_balanced_medium",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_one_busy_high": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_one_busy_high",
+    "pattern": "one_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_one_busy_low": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_one_busy_low",
+    "pattern": "one_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_one_busy_medium": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_one_busy_medium",
+    "pattern": "one_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_three_busy_high": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_three_busy_high",
+    "pattern": "three_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_three_busy_low": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_three_busy_low",
+    "pattern": "three_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_three_busy_medium": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_three_busy_medium",
+    "pattern": "three_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_adjacent_high": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_adjacent_high",
+    "pattern": "two_adjacent",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_adjacent_low": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_adjacent_low",
+    "pattern": "two_adjacent",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_adjacent_medium": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_adjacent_medium",
+    "pattern": "two_adjacent",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_opposite_high": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_opposite_high",
+    "pattern": "two_opposite",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_opposite_low": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_opposite_low",
+    "pattern": "two_opposite",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_C_two_opposite_medium": {
+    "arrival": "random",
+    "case": "C",
+    "id": "core_C_two_opposite_medium",
+    "pattern": "two_opposite",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_balanced_high": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_balanced_high",
+    "pattern": "balanced",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_balanced_low": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_balanced_low",
+    "pattern": "balanced",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_balanced_medium": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_balanced_medium",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_one_busy_high": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_one_busy_high",
+    "pattern": "one_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_one_busy_low": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_one_busy_low",
+    "pattern": "one_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_one_busy_medium": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_one_busy_medium",
+    "pattern": "one_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_three_busy_high": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_three_busy_high",
+    "pattern": "three_busy",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_three_busy_low": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_three_busy_low",
+    "pattern": "three_busy",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_three_busy_medium": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_three_busy_medium",
+    "pattern": "three_busy",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_adjacent_high": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_adjacent_high",
+    "pattern": "two_adjacent",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_adjacent_low": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_adjacent_low",
+    "pattern": "two_adjacent",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_adjacent_medium": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_adjacent_medium",
+    "pattern": "two_adjacent",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_opposite_high": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_opposite_high",
+    "pattern": "two_opposite",
+    "rate": 2800,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_opposite_low": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_opposite_low",
+    "pattern": "two_opposite",
+    "rate": 600,
+    "special": null,
+    "suite": "core"
+  },
+  "core_D_two_opposite_medium": {
+    "arrival": "random",
+    "case": "D",
+    "id": "core_D_two_opposite_medium",
+    "pattern": "two_opposite",
+    "rate": 1600,
+    "special": null,
+    "suite": "core"
+  },
+  "extra_direction_shift": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_direction_shift",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": "direction_shift",
+    "suite": "extra"
+  },
+  "extra_empty_south": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_empty_south",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": "empty_south",
+    "suite": "extra"
+  },
+  "extra_grouped_arrivals": {
+    "arrival": "grouped",
+    "case": "D",
+    "id": "extra_grouped_arrivals",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "extra"
+  },
+  "extra_left_heavy": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_left_heavy",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": "left_heavy",
+    "suite": "extra"
+  },
+  "extra_overload": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_overload",
+    "pattern": "balanced",
+    "rate": 6000,
+    "special": null,
+    "suite": "extra"
+  },
+  "extra_regular_arrivals": {
+    "arrival": "regular",
+    "case": "D",
+    "id": "extra_regular_arrivals",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": null,
+    "suite": "extra"
+  },
+  "extra_right_heavy": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_right_heavy",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": "right_heavy",
+    "suite": "extra"
+  },
+  "extra_sparse": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_sparse",
+    "pattern": "balanced",
+    "rate": 120,
+    "special": null,
+    "suite": "extra"
+  },
+  "extra_surge": {
+    "arrival": "random",
+    "case": "D",
+    "id": "extra_surge",
+    "pattern": "balanced",
+    "rate": 1600,
+    "special": "surge",
+    "suite": "extra"
+  }
+}

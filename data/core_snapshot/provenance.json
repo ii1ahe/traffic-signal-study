@@ -1,0 +1,51 @@
+{
+  "settings": {
+    "max_drain_seconds": 1800,
+    "measurement_seconds": 900,
+    "ns_green_candidates": [
+      24,
+      30,
+      36,
+      38,
+      42,
+      46,
+      48,
+      54,
+      60
+    ],
+    "recovery_hold_seconds": 60,
+    "recovery_window_seconds": 60,
+    "speed_max": 1.2,
+    "speed_mean": 1.0,
+    "speed_min": 0.8,
+    "speed_sd": 0.1,
+    "step_seconds": 1,
+    "tuning_seeds": [
+      10001,
+      10002,
+      10003
+    ],
+    "turn_probabilities": {
+      "left": 0.15,
+      "right": 0.15,
+      "straight": 0.7
+    },
+    "volumes_vph": {
+      "high": 2800,
+      "low": 600,
+      "medium": 1600
+    },
+    "warmup_seconds": 300
+  },
+  "source_sha256": {
+    "experiments/__init__.py": "616b35afe6da4905345bb152ce0a6cb072698470d5a00ca3ef6dde286ae223cd",
+    "experiments/__main__.py": "0c49da007658d746e9c267dd02233bc931363e82ab446d3c39e588ebb08c5dc5",
+    "experiments/metrics.py": "b3c25770c9ca4cb8b40cf2d9cc9a06cfb5a2df1bc7d4ac168ce5c211894f597d",
+    "experiments/reporting.py": "296bc84b7f6b7f5689c6a33adb9181481752d8e8e55039a092d08c9be0efbd8d",
+    "experiments/runner.py": "b28ec3da038c7eace302f2f779d9d1d09545ac9e8e3044df5eb54b6caf7bb35e",
+    "experiments/scenarios.py": "59ea43c890fd8d4cc665f2e378d2ef567c2b87762180da6f0144965a9bb1524b",
+    "intersection/intersection.edg.xml": "44bf0f9bd982f70faad2fe708f4a3c39b5c0466f4ea7ce4025d44f5941c20b72",
+    "intersection/intersection.nod.xml": "f9d99ec8c622bdcbd6415f288796a47f2e9a214bd5875d356d852b77c11b749a"
+  },
+  "sumo_version": "Eclipse SUMO sumo 1.28.0"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "key": "core_D_three_busy_high_seed_2",
+    "role": "strongest_reduction",
+    "scenario": "core_D_three_busy_high",
+    "seed": 2,
+    "typical": true
+  },
+  {
+    "key": "core_D_three_busy_high_seed_5",
+    "role": "strongest_reduction",
+    "scenario": "core_D_three_busy_high",
+    "seed": 5,
+    "typical": false
+  },
+  {
+    "key": "core_D_three_busy_high_seed_6",
+    "role": "strongest_reduction",
+    "scenario": "core_D_three_busy_high",
+    "seed": 6,
+    "typical": false
+  },
+  {
+    "key": "core_D_three_busy_high_seed_10",
+    "role": "strongest_reduction",
+    "scenario": "core_D_three_busy_high",
+    "seed": 10,
+    "typical": false
+  },
+  {
+    "key": "core_A_two_adjacent_high_seed_1",
+    "role": "closest_difference",
+    "scenario": "core_A_two_adjacent_high",
+    "seed": 1,
+    "typical": false
+  },
+  {
+    "key": "core_A_two_adjacent_high_seed_2",
+    "role": "closest_difference",
+    "scenario": "core_A_two_adjacent_high",
+    "seed": 2,
+    "typical": true
+  },
+  {
+    "key": "core_A_two_adjacent_high_seed_3",
+    "role": "closest_difference",
+    "scenario": "core_A_two_adjacent_high",
+    "seed": 3,
+    "typical": false
+  },
+  {
+    "key": "core_C_one_busy_high_seed_5",
+    "role": "largest_increase",
+    "scenario": "core_C_one_busy_high",
+    "seed": 5,
+    "typical": true
+  },
+  {
+    "key": "core_C_one_busy_high_seed_6",
+    "role": "largest_increase",
+    "scenario": "core_C_one_busy_high",
+    "seed": 6,
+    "typical": false
+  },
+  {
+    "key": "core_C_one_busy_high_seed_9",
+    "role": "largest_increase",
+    "scenario": "core_C_one_busy_high",
+    "seed": 9,
+    "typical": false
+  }
+]

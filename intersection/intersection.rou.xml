@@ -1,0 +1,18 @@
+<routes>
+	<route id="west_east" edges="WC CE"/>
+	<route id="east_west" edges="EC CW"/>
+	<route id="north_south" edges="NC CS"/>
+	<route id="south_north" edges="SC CN"/>
+
+	<flow id="from_west" route="west_east" begin="0" end="600" period="4"/>
+	<flow id="from_east" route="east_west" begin="0" end="600" period="6"/>
+	<flow id="from_north" route="north_south" begin="0" end="600" period="6"/>
+	<flow id="from_south" route="south_north" begin="0" end="600" period="6"/>
+</routes>
+
+
+
+
+
+
+

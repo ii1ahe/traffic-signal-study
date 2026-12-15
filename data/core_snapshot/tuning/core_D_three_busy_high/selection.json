@@ -1,0 +1,13 @@
+{
+  "ew_green": 48,
+  "mean_accrued_delay": 365.57187238095236,
+  "mean_unserved": 0,
+  "ns_green": 36,
+  "objective": "minimize unserved cohort, then mean accrued timeLoss+departure delay; ties closest to 42",
+  "tuning_seeds": [
+    10001,
+    10002,
+    10003
+  ],
+  "valid": true
+}

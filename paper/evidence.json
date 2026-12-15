@@ -1,0 +1,234 @@
+{
+  "table": [
+    {
+      "controller": "fixed",
+      "mean_time_loss_s": 37.03574487539682,
+      "mean_depart_delay_s": 51.316034916666666,
+      "mean_total_delay_s": 88.3517797920635
+    },
+    {
+      "controller": "adjusted",
+      "mean_time_loss_s": 34.41508374186508,
+      "mean_depart_delay_s": 40.763651583333335,
+      "mean_total_delay_s": 75.17873532519842
+    },
+    {
+      "controller": "actuated",
+      "mean_time_loss_s": 23.4951132140873,
+      "mean_depart_delay_s": 43.823131345238096,
+      "mean_total_delay_s": 67.3182445593254
+    }
+  ],
+  "effects": {
+    "actuated_minus_fixed": {
+      "effect": -21.033535232738096,
+      "ci_lower": -22.53678148392857,
+      "ci_upper": -19.129831489484125,
+      "reduction_percent": 23.80657784397855
+    },
+    "actuated_minus_adjusted": {
+      "effect": -7.860490765873016,
+      "ci_lower": -8.997568473214287,
+      "ci_upper": -6.392546553174603,
+      "reduction_percent": 10.45573689404475
+    }
+  },
+  "counts": {
+    "actuated_minus_fixed": {
+      "lower": 57,
+      "higher": 3
+    },
+    "actuated_minus_adjusted": {
+      "lower": 54,
+      "higher": 6
+    }
+  },
+  "reversals": [
+    "core_C_one_busy_high",
+    "core_C_two_adjacent_high",
+    "core_C_two_opposite_high",
+    "core_D_balanced_high",
+    "core_D_one_busy_high",
+    "core_D_two_opposite_high"
+  ],
+  "figure1": [
+    {
+      "rate": 600,
+      "comparator": "fixed",
+      "metric": "mean_time_loss_s",
+      "effect": -10.3397041,
+      "ci_lower": -11.588431533333333,
+      "ci_upper": -9.256656166666668
+    },
+    {
+      "rate": 600,
+      "comparator": "fixed",
+      "metric": "mean_total_delay_s",
+      "effect": -10.3397041,
+      "ci_lower": -11.588431533333333,
+      "ci_upper": -9.256656166666668
+    },
+    {
+      "rate": 600,
+      "comparator": "adjusted",
+      "metric": "mean_time_loss_s",
+      "effect": -9.768812133333334,
+      "ci_lower": -10.750354333333334,
+      "ci_upper": -8.852834366666666
+    },
+    {
+      "rate": 600,
+      "comparator": "adjusted",
+      "metric": "mean_total_delay_s",
+      "effect": -9.768812133333334,
+      "ci_lower": -10.750354333333334,
+      "ci_upper": -8.852834366666666
+    },
+    {
+      "rate": 1600,
+      "comparator": "fixed",
+      "metric": "mean_time_loss_s",
+      "effect": -19.4250268625,
+      "ci_lower": -20.629360374999997,
+      "ci_upper": -17.8966430125
+    },
+    {
+      "rate": 1600,
+      "comparator": "fixed",
+      "metric": "mean_total_delay_s",
+      "effect": -25.0287018625,
+      "ci_lower": -27.2968450625,
+      "ci_upper": -22.288219462500003
+    },
+    {
+      "rate": 1600,
+      "comparator": "adjusted",
+      "metric": "mean_time_loss_s",
+      "effect": -12.9461589,
+      "ci_lower": -14.492537762500001,
+      "ci_upper": -11.660773025000001
+    },
+    {
+      "rate": 1600,
+      "comparator": "adjusted",
+      "metric": "mean_total_delay_s",
+      "effect": -13.1002839,
+      "ci_lower": -14.782955925,
+      "ci_upper": -11.697973375
+    },
+    {
+      "rate": 2800,
+      "comparator": "fixed",
+      "metric": "mean_time_loss_s",
+      "effect": -10.857164021428572,
+      "ci_lower": -12.427796578571428,
+      "ci_upper": -9.584389714285715
+    },
+    {
+      "rate": 2800,
+      "comparator": "fixed",
+      "metric": "mean_total_delay_s",
+      "effect": -27.732199735714286,
+      "ci_lower": -30.9641332,
+      "ci_upper": -24.431392785714287
+    },
+    {
+      "rate": 2800,
+      "comparator": "adjusted",
+      "metric": "mean_time_loss_s",
+      "effect": -10.04494055,
+      "ci_lower": -12.022824185714285,
+      "ci_upper": -8.330116364285715
+    },
+    {
+      "rate": 2800,
+      "comparator": "adjusted",
+      "metric": "mean_total_delay_s",
+      "effect": -0.7123762642857147,
+      "ci_lower": -3.3581510214285712,
+      "ci_upper": 2.5428435642857137
+    }
+  ],
+  "figure2": {
+    "mean_time_loss_s": -17.50712757142857,
+    "mean_depart_delay_s": 44.80028571428571,
+    "mean_total_delay_s": 27.293158142857123
+  },
+  "reversal_example": {
+    "scenario": "core_C_one_busy_high",
+    "comparison": "actuated_minus_adjusted",
+    "metric": "mean_total_delay_s",
+    "paired_seeds": "10",
+    "effect_s": "27.293158142857134",
+    "reduction_percent": "-8.502281119288265",
+    "ci_lower_s": "10.020071428571418",
+    "ci_upper_s": "44.063939999999995",
+    "improved_seeds": "1",
+    "worsened_seeds": "9",
+    "tied_seeds": "0",
+    "seed_sd_s": "29.41024824239475"
+  },
+  "tradeoff_scenarios": [
+    "core_A_two_adjacent_high",
+    "core_B_two_adjacent_high",
+    "core_C_balanced_high",
+    "core_C_three_busy_high",
+    "core_D_three_busy_high",
+    "core_D_two_adjacent_high"
+  ],
+  "north_example": {
+    "scenario": "core_C_balanced_high",
+    "case": "C",
+    "pattern": "balanced",
+    "volume_vph": "2800",
+    "controller": "actuated",
+    "group": "N",
+    "group_type": "approach",
+    "planned_trips": "1750",
+    "min_vehicles_per_seed": "175",
+    "max_vehicles_per_seed": "175",
+    "nonempty_seeds": "10",
+    "mean_time_loss_s": "142.35128742857142",
+    "mean_total_delay_s": "629.4394354285714",
+    "mean_waiting_s": "128.76057142857144",
+    "p95_waiting_s": "366.3",
+    "mean_depart_delay_s": "487.088148",
+    "mean_time_loss_s_minus_fixed": "-3.338077714285731",
+    "mean_total_delay_s_minus_fixed": "13.055636571428522",
+    "mean_waiting_s_minus_fixed": "-2.4108571428571395",
+    "p95_waiting_s_minus_fixed": "1.1999999999999886",
+    "mean_depart_delay_s_minus_fixed": "16.39371428571428",
+    "mean_time_loss_s_minus_adjusted": "4.468011999999987",
+    "mean_total_delay_s_minus_adjusted": "124.29486914285712",
+    "mean_waiting_s_minus_adjusted": "5.808000000000007",
+    "p95_waiting_s_minus_adjusted": "52.60000000000002",
+    "mean_depart_delay_s_minus_adjusted": "119.82685714285714"
+  },
+  "tradeoff_overall": {
+    "scenario": "core_C_balanced_high",
+    "comparison": "actuated_minus_adjusted",
+    "metric": "mean_total_delay_s",
+    "paired_seeds": "10",
+    "effect_s": "-3.174051142857144",
+    "reduction_percent": "0.9194260760960627",
+    "ci_lower_s": "-19.39926700000001",
+    "ci_upper_s": "12.754670428571433",
+    "improved_seeds": "3",
+    "worsened_seeds": "7",
+    "tied_seeds": "0",
+    "seed_sd_s": "28.3456201005296"
+  },
+  "fresh_seeds": {
+    "batch": "fresh_seeds",
+    "ci_lower": "12.540681000000012",
+    "ci_upper": "41.91837399999999",
+    "comparison": "actuated_minus_adjusted",
+    "effect": "27.58572578571429",
+    "eligible_pairs": "20",
+    "metric": "mean_total_delay_s",
+    "negative": "6",
+    "planned_pairs": "20",
+    "positive": "14",
+    "scenario": "core_C_one_busy_high"
+  }
+}

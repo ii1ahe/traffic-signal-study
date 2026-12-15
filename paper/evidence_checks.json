@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "source_sha256": {
+    "analysis/core_60/data/grid_summary.json": "04bd04c739737229073ad276ffc63085f733a42f24630bc1468401334c378d37",
+    "analysis/core_60/tables/S1_master_scenarios.csv": "b3d9ad17fe58384a1ba977c2a1215a1b5ec49e8320a381dc3caaa5326db25c3e",
+    "analysis/core_60/tables/S2_paired_delays.csv": "52a72b06aaa40a0273e0f9ff73014f98930ff7b7cbcbd5882ee8c69ddba644d8",
+    "analysis/core_60/tables/S3_approach_fairness.csv": "3ef930094111ff4cd42ae0bf329c20272ca36d7ccf22e6e15b3d1df73091649c",
+    "analysis/core_60/tables/O1_volume_vph.csv": "5fe82adf3b1677d828ba369e831494843c49a686e31140caee2ab2459bfb8c70",
+    "analysis/core_60/data/followup_paired_comparisons.csv": "24b5b9aad066e8069d9a8b86d7f43a55a4b5ec123327b6b93fa6d93d96ec0e33",
+    "data/core_snapshot/reports/run_summary.csv": "fec61a0f665652e10059412041ad01dd6c6b37e16b9497582b115fbb037d1a05",
+    "data/core_snapshot/provenance.json": "9ca5a60c3ec1c45ef03a8a2d6e60f048a6d2fe5943501e0eedf4fa05a585e1de",
+    "data/core_snapshot/reports/core_audit.json": "0d406c64019be6692c0248ec2502bb38975182260932f5aeaa00cfe32271bd3a"
+  },
+  "checks": [
+    "1800 valid completed evaluations; 60 scenarios; seeds 1\u201310",
+    "run means independently regrouped against master and grid means",
+    "per-run additive delay identity",
+    "paired effects and percentage denominators",
+    "57/60 and 54/60 directions and six high-volume turning reversals",
+    "six favorable scenarios with an approach tradeoff",
+    "Figure 1 twelve estimates match scenario summaries",
+    "Figure 2 components add to total paired effect",
+    "twenty fresh-seed pairs selected"
+  ]
+}
